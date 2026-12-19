@@ -60,6 +60,7 @@ session into your issue.
 ## Credits
 
 - Built on [VISE](https://github.com/letilav0/VISE) (VI Script Extender) and its GTA VI 1.0.2.1 native map.
+- Made with the assistance of Anthropic's Claude Opus 5.5.
 
 ## Licence
 
